@@ -1,0 +1,182 @@
+server:
+  port: 8085
+  compression:
+    enabled: true
+  tomcat:
+    threads:
+      max: 1000
+      min-spare: 200
+    accept-count: 200
+    connection-timeout: 5000ms
+---
+spring:
+  datasource:
+    url: "jdbc:postgresql://localhost:5432/lombard"
+    username: postgres
+    password: 12345
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 30000
+      leak-detection-threshold: 60000
+      pool-name: LombardHikariCP
+      # Performance optimizations
+      connection-test-query: SELECT 1
+      validation-timeout: 5000
+      idle-timeout: 300000
+      max-lifetime: 1200000
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        jdbc.batch_size: 20
+        order_inserts: true
+        order_updates: true
+        batch_versioned_data: true
+        # Performance optimizations
+        jdbc.batch_versioned_data: true
+        jdbc.fetch_size: 20
+        default_batch_fetch_size: 20
+        # Connection pool optimizations
+        connection.provider_disables_autocommit: false
+        # Transaction timeout
+        jta:
+          timeout: 300
+        # Query optimizations
+        query.in_clause_parameter_padding: true
+        query.fail_on_pagination_over_collection_fetch: true
+        # Statistics
+        generate_statistics: false
+        jmx_enabled: false
+        # Second level cache
+        cache:
+          use_second_level_cache: false
+          use_query_cache: false
+    show-sql: true
+    # Performance optimizations
+    open-in-view: false
+    defer-datasource-initialization: false
+  liquibase:
+    enabled: false
+  cache:
+    type: caffeine
+    caffeine:
+      spec: maximumSize=1000,expireAfterWrite=10m
+    redis:
+      time-to-live: 1h
+  data:
+    redis:
+      host: localhost
+      password: aue123456
+      port: 6379
+      timeout: 5000ms
+      # Redis performance optimizations
+      lettuce:
+        pool:
+          max-active: 20
+          max-idle: 10
+          min-idle: 5
+          max-wait: 2000ms
+
+# PostgreSQL specific optimizations
+---
+spring:
+  jpa:
+    properties:
+      hibernate:
+        # PostgreSQL specific settings
+        jdbc:
+          lob:
+            non_contextual_creation: true
+        # Query plan cache
+        query:
+          plan_cache_max_size: 2048
+          plan_parameter_metadata_max_size: 128
+        # Statistics
+        statistics:
+          enabled: true
+          query:
+            enabled: true
+          session:
+            enabled: true
+
+jwt:
+  secret-key: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+  access-token-expiration: 1800000  # 30 minutes in milliseconds
+  refresh-token-expiration: 604800000  # 7 days in milliseconds
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web: DEBUG
+    org.springframework.security: DEBUG
+    www.test.com: DEBUG
+    org.hibernate.SQL: DEBUG
+    # Performance monitoring
+    org.hibernate.stat: DEBUG
+    org.hibernate.cache: DEBUG
+  file:
+    name: logs/lombard-app.log
+  logback:
+    rollingpolicy:
+      max-file-size: 50MB
+      max-history: 30
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
+  endpoint:
+    health:
+      show-details: always
+  prometheus:
+    metrics:
+      export:
+        enabled: true
+---
+# Database monitoring
+management:
+  metrics:
+    jvm:
+      enabled: true
+    hikaricp:
+      enabled: true
+    jdbc:
+      enabled: true
+  prometheus:
+    metrics:
+      export:
+        enabled: true
+
+---
+spring:
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    time-zone: UTC
+
+# Performance monitoring
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus,info,env
+  metrics:
+    jvm:
+      enabled: true
+    hikaricp:
+      enabled: true
+    jdbc:
+      enabled: true
+    cache:
+      enabled: true
+    redis:
+      enabled: true
+  prometheus:
+    metrics:
+      export:
+        enabled: true

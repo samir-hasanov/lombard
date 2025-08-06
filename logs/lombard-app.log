@@ -1,0 +1,123 @@
+2025-08-06T13:19:36.032+04:00  INFO 5392 --- [main] www.test.com.LombardApplication          : Starting LombardApplication using Java 17.0.4.1 with PID 5392 (D:\MC\Lobard_apps\lombard\build\classes\java\main started by samir in D:\MC\Lobard_apps\lombard)
+2025-08-06T13:19:36.038+04:00 DEBUG 5392 --- [main] www.test.com.LombardApplication          : Running with Spring Boot v3.2.1, Spring v6.1.2
+2025-08-06T13:19:36.038+04:00  INFO 5392 --- [main] www.test.com.LombardApplication          : No active profile set, falling back to 1 default profile: "default"
+2025-08-06T13:19:37.338+04:00  INFO 5392 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-06T13:19:37.339+04:00  INFO 5392 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06T13:19:37.432+04:00  INFO 5392 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 84 ms. Found 7 JPA repository interfaces.
+2025-08-06T13:19:37.447+04:00  INFO 5392 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-06T13:19:37.448+04:00  INFO 5392 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-08-06T13:19:37.463+04:00  INFO 5392 --- [main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface www.test.com.repository.CreditRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-06T13:19:37.464+04:00  INFO 5392 --- [main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface www.test.com.repository.CustomerRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-06T13:19:37.465+04:00  INFO 5392 --- [main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface www.test.com.repository.PermissionRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-06T13:19:37.466+04:00  INFO 5392 --- [main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface www.test.com.repository.PledgeRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-06T13:19:37.466+04:00  INFO 5392 --- [main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface www.test.com.repository.RoleRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-06T13:19:37.466+04:00  INFO 5392 --- [main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface www.test.com.repository.TokenRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-06T13:19:37.467+04:00  INFO 5392 --- [main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface www.test.com.repository.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-06T13:19:37.468+04:00  INFO 5392 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2025-08-06T13:19:38.453+04:00  INFO 5392 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8085 (http)
+2025-08-06T13:19:38.466+04:00  INFO 5392 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-06T13:19:38.466+04:00  INFO 5392 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-08-06T13:19:38.540+04:00  INFO 5392 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-06T13:19:38.545+04:00  INFO 5392 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2450 ms
+2025-08-06T13:19:38.884+04:00  INFO 5392 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06T13:19:38.959+04:00  INFO 5392 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-08-06T13:19:38.998+04:00  INFO 5392 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-06T13:19:39.193+04:00  INFO 5392 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06T13:19:39.216+04:00  INFO 5392 --- [main] com.zaxxer.hikari.HikariDataSource       : LombardHikariCP - Starting...
+2025-08-06T13:19:39.616+04:00  INFO 5392 --- [main] com.zaxxer.hikari.pool.HikariPool        : LombardHikariCP - Added connection org.postgresql.jdbc.PgConnection@5e763c07
+2025-08-06T13:19:39.618+04:00  INFO 5392 --- [main] com.zaxxer.hikari.HikariDataSource       : LombardHikariCP - Start completed.
+2025-08-06T13:19:39.788+04:00  WARN 5392 --- [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06T13:19:40.732+04:00  INFO 5392 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06T13:19:41.637+04:00  INFO 5392 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06T13:19:41.782+04:00 DEBUG 5392 --- [main] o.h.stat.internal.StatisticsInitiator    : Statistics initialized [enabled=false]
+2025-08-06T13:19:42.101+04:00 DEBUG 5392 --- [main] o.s.w.f.ServerHttpObservationFilter      : Filter 'webMvcObservationFilter' configured for use
+2025-08-06T13:19:42.102+04:00 DEBUG 5392 --- [main] w.t.com.config.security.JwtAuthFilter    : Filter 'jwtAuthFilter' configured for use
+2025-08-06T13:19:42.825+04:00  INFO 5392 --- [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06T13:19:43.961+04:00 DEBUG 5392 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 37 mappings in 'requestMappingHandlerMapping'
+2025-08-06T13:19:44.037+04:00 DEBUG 5392 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-08-06T13:19:44.215+04:00  INFO 5392 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 5 endpoint(s) beneath base path '/actuator'
+2025-08-06T13:19:44.335+04:00  INFO 5392 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3cb034af, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@491cb3d0, org.springframework.security.web.context.SecurityContextHolderFilter@1915d4a6, org.springframework.security.web.header.HeaderWriterFilter@7649dcbd, org.springframework.web.filter.CorsFilter@4e91272d, org.springframework.security.web.authentication.logout.LogoutFilter@58f83032, www.test.com.config.security.JwtAuthFilter@64404db6, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4920e146, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5ff8ddb5, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2356947a, org.springframework.security.web.session.SessionManagementFilter@44a99029, org.springframework.security.web.access.ExceptionTranslationFilter@21ebf946, org.springframework.security.web.access.intercept.AuthorizationFilter@54188be5]
+2025-08-06T13:19:44.494+04:00 DEBUG 5392 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-08-06T13:19:44.527+04:00 DEBUG 5392 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-08-06T13:19:45.138+04:00  INFO 5392 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8085 (http) with context path ''
+2025-08-06T13:19:45.156+04:00  INFO 5392 --- [main] www.test.com.LombardApplication          : Started LombardApplication in 9.657 seconds (process running for 10.591)
+2025-08-06T13:19:45.164+04:00  INFO 5392 --- [main] www.test.com.config.DataInitializer      : Starting database initialization...
+2025-08-06T13:19:45.164+04:00  INFO 5392 --- [main] www.test.com.config.DataInitializer      : Creating default permissions...
+2025-08-06T13:19:45.294+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.424+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.428+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.431+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.434+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.437+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.441+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.443+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.446+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.449+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.451+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.452+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.454+04:00  INFO 5392 --- [main] www.test.com.config.DataInitializer      : Default permissions created successfully
+2025-08-06T13:19:45.454+04:00  INFO 5392 --- [main] www.test.com.config.DataInitializer      : Creating default roles...
+2025-08-06T13:19:45.457+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select r1_0.id,r1_0.created_at,r1_0.name from lombard_roles r1_0 where r1_0.name=?
+2025-08-06T13:19:45.468+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.role_id,p1_1.id,p1_1.description,p1_1.name from role_permissions p1_0 join permissions p1_1 on p1_1.id=p1_0.permission_id where p1_0.role_id=?
+2025-08-06T13:19:45.475+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.477+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.479+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.481+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0 where p1_0.name=?
+2025-08-06T13:19:45.500+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select r1_0.id,r1_0.created_at,r1_0.name,p1_0.role_id,p1_1.id,p1_1.description,p1_1.name from lombard_roles r1_0 left join role_permissions p1_0 on r1_0.id=p1_0.role_id left join permissions p1_1 on p1_1.id=p1_0.permission_id where r1_0.id=?
+2025-08-06T13:19:45.532+04:00  INFO 5392 --- [main] www.test.com.config.DataInitializer      : USER role created with 4 permissions
+2025-08-06T13:19:45.534+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select r1_0.id,r1_0.created_at,r1_0.name from lombard_roles r1_0 where r1_0.name=?
+2025-08-06T13:19:45.535+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.role_id,p1_1.id,p1_1.description,p1_1.name from role_permissions p1_0 join permissions p1_1 on p1_1.id=p1_0.permission_id where p1_0.role_id=?
+2025-08-06T13:19:45.545+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select p1_0.id,p1_0.description,p1_0.name from permissions p1_0
+2025-08-06T13:19:45.549+04:00 DEBUG 5392 --- [main] org.hibernate.SQL                        : select r1_0.id,r1_0.created_at,r1_0.name,p1_0.role_id,p1_1.id,p1_1.description,p1_1.name from lombard_roles r1_0 left join role_permissions p1_0 on r1_0.id=p1_0.role_id left join permissions p1_1 on p1_1.id=p1_0.permission_id where r1_0.id=?
+2025-08-06T13:19:45.555+04:00  INFO 5392 --- [main] www.test.com.config.DataInitializer      : ADMIN role created with 12 permissions
+2025-08-06T13:19:45.555+04:00  INFO 5392 --- [main] www.test.com.config.DataInitializer      : Database initialization completed successfully
+2025-08-06T13:19:45.841+04:00  WARN 5392 --- [boundedElastic-1] o.s.b.a.d.r.RedisReactiveHealthIndicator : Redis health check failed
+
+org.springframework.data.redis.RedisConnectionFailureException: Unable to connect to Redis
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.translateException(LettuceConnectionFactory.java:1805) ~[spring-data-redis-3.2.1.jar:3.2.1]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1736) ~[spring-data-redis-3.2.1.jar:3.2.1]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getNativeConnection(LettuceConnectionFactory.java:1538) ~[spring-data-redis-3.2.1.jar:3.2.1]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.lambda$getConnection$0(LettuceConnectionFactory.java:1518) ~[spring-data-redis-3.2.1.jar:3.2.1]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.doInLock(LettuceConnectionFactory.java:1478) ~[spring-data-redis-3.2.1.jar:3.2.1]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getConnection(LettuceConnectionFactory.java:1515) ~[spring-data-redis-3.2.1.jar:3.2.1]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getSharedReactiveConnection(LettuceConnectionFactory.java:1224) ~[spring-data-redis-3.2.1.jar:3.2.1]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getReactiveConnection(LettuceConnectionFactory.java:1099) ~[spring-data-redis-3.2.1.jar:3.2.1]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getReactiveConnection(LettuceConnectionFactory.java:130) ~[spring-data-redis-3.2.1.jar:3.2.1]
+	at reactor.core.publisher.MonoSupplier.call(MonoSupplier.java:67) ~[reactor-core-3.6.1.jar:3.6.1]
+	at reactor.core.publisher.FluxSubscribeOnCallable$CallableSubscribeOnSubscription.run(FluxSubscribeOnCallable.java:228) ~[reactor-core-3.6.1.jar:3.6.1]
+	at reactor.core.scheduler.SchedulerTask.call(SchedulerTask.java:68) ~[reactor-core-3.6.1.jar:3.6.1]
+	at reactor.core.scheduler.SchedulerTask.call(SchedulerTask.java:28) ~[reactor-core-3.6.1.jar:3.6.1]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+Caused by: io.lettuce.core.RedisConnectionException: Unable to connect to localhost/<unresolved>:6379
+	at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:78) ~[lettuce-core-6.3.0.RELEASE.jar:6.3.0.RELEASE/9bb1669]
+	at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:56) ~[lettuce-core-6.3.0.RELEASE.jar:6.3.0.RELEASE/9bb1669]
+	at io.lettuce.core.AbstractRedisClient.getConnection(AbstractRedisClient.java:350) ~[lettuce-core-6.3.0.RELEASE.jar:6.3.0.RELEASE/9bb1669]
+	at io.lettuce.core.RedisClient.connect(RedisClient.java:215) ~[lettuce-core-6.3.0.RELEASE.jar:6.3.0.RELEASE/9bb1669]
+	at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.lambda$getConnection$1(StandaloneConnectionProvider.java:112) ~[spring-data-redis-3.2.1.jar:3.2.1]
+	at java.base/java.util.Optional.orElseGet(Optional.java:364) ~[na:na]
+	at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.getConnection(StandaloneConnectionProvider.java:112) ~[spring-data-redis-3.2.1.jar:3.2.1]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1734) ~[spring-data-redis-3.2.1.jar:3.2.1]
+	... 16 common frames omitted
+Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: no further information: localhost/127.0.0.1:6379
+Caused by: java.net.ConnectException: Connection refused: no further information
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946) ~[na:na]
+	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337) ~[netty-transport-4.1.104.Final.jar:4.1.104.Final]
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:335) ~[netty-transport-4.1.104.Final.jar:4.1.104.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776) ~[netty-transport-4.1.104.Final.jar:4.1.104.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) ~[netty-transport-4.1.104.Final.jar:4.1.104.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) ~[netty-transport-4.1.104.Final.jar:4.1.104.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.104.Final.jar:4.1.104.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.104.Final.jar:4.1.104.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.104.Final.jar:4.1.104.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.104.Final.jar:4.1.104.Final]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2025-08-06T13:21:08.168+04:00  INFO 5392 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06T13:21:08.172+04:00  INFO 5392 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : LombardHikariCP - Shutdown initiated...
+2025-08-06T13:21:08.173+04:00  INFO 5392 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : LombardHikariCP - Shutdown completed.
