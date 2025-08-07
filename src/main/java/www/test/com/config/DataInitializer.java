@@ -4,15 +4,21 @@ import jakarta.annotation.PostConstruct;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.boot.context.event.ApplicationReadyEvent;
 import org.springframework.context.event.EventListener;
+import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Propagation;
 import www.test.com.entity.Permission;
 import www.test.com.entity.Role;
+import www.test.com.entity.User;
 import www.test.com.repository.PermissionRepository;
 import www.test.com.repository.RoleRepository;
+import www.test.com.repository.UserRepository;
 
+import java.time.Instant;
 import java.util.HashSet;
 import java.util.Set;
 
@@ -23,6 +29,10 @@ public class DataInitializer {
 
     private final RoleRepository roleRepository;
     private final PermissionRepository permissionRepository;
+    private final UserRepository userRepository;
+    @Autowired
+    @Qualifier("customPasswordEncoderForDefaultAdminUser")
+    private PasswordEncoder passwordEncoder;
 
     @EventListener(ApplicationReadyEvent.class)
     public void initialize() {
@@ -30,10 +40,11 @@ public class DataInitializer {
             log.info("Starting database initialization...");
             createDefaultPermissions();
             createDefaultRoles();
+            createDefaultAdminUser();
             log.info("Database initialization completed successfully");
         } catch (Exception e) {
             log.error("Database initialization failed: {}", e.getMessage(), e);
-            // Don't throw exception to prevent application startup failure
+            // Exception tuluyaq "mence duzdu"
         }
     }
 
@@ -102,6 +113,43 @@ public class DataInitializer {
 
         } catch (Exception e) {
             log.error("Error creating default roles: {}", e.getMessage(), e);
+            throw e;
+        }
+    }
+
+
+    private void createDefaultAdminUser() {
+        try {
+            log.info("Checking for default admin user...");
+
+            String defaultAdminUsername = "s.hasanov";
+            String defaultAdminEmail = "samirhasanov18@gmail.com";
+
+            // Əgər admin istifadəçi varsa, heç nə etmirik
+            if (userRepository.findByUsername(defaultAdminUsername).isPresent()) {
+                log.info("Default admin user already exists.");
+                return;
+            }
+
+            // ADMIN rolu varsa götürürük, yoxdursa Exception tuluyaq
+            Role adminRole = roleRepository.findByName("ADMIN")
+                    .orElseThrow(() -> new RuntimeException("ADMIN role not found"));
+
+            // Default Admini yaradaq!
+            User adminUser = User.builder()
+                    .username(defaultAdminUsername)
+                    .email(defaultAdminEmail)
+                    .password(passwordEncoder.encode("Samir1992@"))// şifrəni encode edim yoxluyaq gorek encoder ucun bean yaratmisig
+                    .active(true)
+                    .createdAt(Instant.now())
+                    .build();
+
+            adminUser.addRole(adminRole);
+            userRepository.save(adminUser);
+
+            log.info("Default admin user created successfully.");
+        } catch (Exception e) {
+            log.error("Error creating default admin user: {}", e.getMessage(), e);
             throw e;
         }
     }
